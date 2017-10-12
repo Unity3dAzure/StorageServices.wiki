@@ -1,0 +1,1 @@
+While developing this library for Unity there was a lot of shared code with App Services. The plan is to refactor this so that the libraries will have a dependency structure using a common RESTClient. While like sounds great, the problem with there is no package manager for Unity so I need to figure out the best way forward. Any ideas drop me a tweet @deadlyfingers
